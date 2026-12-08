@@ -1,0 +1,14 @@
+.git
+.pytest_cache
+__pycache__
+*.pyc
+node_modules
+test-results
+playwright-report
+data/
+tests/
+e2e/
+debug.log
+package.json
+package-lock.json
+playwright.config.ts
